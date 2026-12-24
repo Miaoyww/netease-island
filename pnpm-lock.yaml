@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@nonsplayer/plugin-sdk':
-        specifier: 3.0.0
-        version: 3.0.0(react@19.3.1)
+        specifier: 3.1.0
+        version: 3.1.0(react@19.3.1)
       '@types/react':
         specifier: ^19.1.8
         version: 19.3.0
@@ -89,8 +89,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@nonsplayer/plugin-sdk@3.0.0':
-    resolution: {integrity: sha512-0eEWnOtUAvm7MOq1MhWZsazFF9O5qj2ZZbYsh0XHkSA8yiFJbr+CEb4uQh5vnShNB4dUkzcOfibRuMBTEGDFyg==}
+  '@nonsplayer/plugin-sdk@3.1.0':
+    resolution: {integrity: sha512-H2TEPkqsOFeAMtz2G2wjZkRdo58K4FVxZfPjeYgqnMsvUwDbBOOsnp918KZbYz4SobsaxaVjRshHnJb5PfFPvA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -420,6 +420,7 @@ packages:
 
   tldts-core@7.4.20:
     resolution: {integrity: sha512-C630TWXZCZmLq0F2bW4QqwnaaxCQ/svpAqvJwnC4JvgEM5ohhBnGsEzTLSOXcN+xjz+kEaHS5uoWIw2klnqd0A==}
+    deprecated: Partial release, see https://github.com/remusao/tldts/issues/2735. Use >=7.4.22.
 
   tldts@7.4.19:
     resolution: {integrity: sha512-48dH6aSpQnpbzDUc4vIQZ1VjB8tkK+e8c1yx05/SZK+rkssgjEOlxDd/yU8/a4vGYQ9vRgJr9dwMq9TJ0b3X2Q==}
@@ -555,7 +556,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@nonsplayer/plugin-sdk@3.0.0(react@19.3.1)':
+  '@nonsplayer/plugin-sdk@3.1.0(react@19.3.1)':
     dependencies:
       '@types/react': 19.3.0
       ajv: 8.20.0

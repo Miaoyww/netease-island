@@ -3,7 +3,7 @@
   "name": "灵动岛",
   "description": "识别剪贴板中的网易云音乐链接，在灵动岛中查看歌曲并快速播放。",
   "authors": [{ "name": "NonsPlayer", "link": "https://github.com/Miaoyww" }],
-  "version": "2.0.1",
+  "version": "2.0.2",
   "backend": "backend.wasm",
   "frontend": "ui.mjs",
   "configuration": "configuration.json",
