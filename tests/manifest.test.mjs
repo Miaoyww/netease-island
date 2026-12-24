@@ -9,7 +9,7 @@ const sdkPackage = createRequire(import.meta.url)('@nonsplayer/plugin-sdk/packag
 const lock = readFileSync(new URL('../pnpm-lock.yaml', import.meta.url), 'utf8')
 
 test('manifest matches the package and plugin/UI API 3 contract', () => {
-  assert.equal(manifest.version, '2.0.0')
+  assert.equal(manifest.version, '2.0.1')
   assert.equal(packageJson.version, manifest.version)
   assert.equal(manifest.engines.pluginApi, '^3.0.0')
   assert.equal(manifest.engines.uiApi, '^3.0.0')
