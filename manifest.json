@@ -9,7 +9,7 @@
   "configuration": "configuration.json",
   "permissions": ["clipboard:read", "music:metadata", "player:control", "ui", "config"],
   "engines": {
-    "app": "^1.0.0",
+    "app": "^2.0.0",
     "pluginApi": "^3.0.0",
     "uiApi": "^3.0.0"
   },
